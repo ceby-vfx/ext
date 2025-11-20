@@ -1,0 +1,13 @@
+{
+  "name": "ext",
+  "version": "1.0.0",
+  "description": "UI automation helpers for browser actions",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "playwright": "^1.45.0"
+  }
+}
